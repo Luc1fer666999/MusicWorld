@@ -75,6 +75,8 @@
 
 [Готовы запустить свой музыкальный портал? Нажмите на кнопку ниже]
 
+![текст](images/скриншот.png)
+
 [![Купить сейчас](https://online.sberbank.ru/app/cta/details/3200080700215243/requisites)]связаться со мной ([https://t.me/Arch1_21RUS; https://vk.com/tema_star1993))
 
 ---
